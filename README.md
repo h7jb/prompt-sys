@@ -35,7 +35,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/s11754754-stack/prompt-sys
+git clone https://github.com/h7jb/prompt-sys
 cd prompt-sys
 
 # Install core package
